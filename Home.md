@@ -8,15 +8,15 @@ In this page, we want guide you step by step to get started.
 
 ### Setup
 
-The basic download and installation instructions are listed at [Download & Install](#getstarted/setup/basic_installation) 
+The basic download and installation instructions are listed at [Download & Install](http://01org.github.io/intel-iot-services-orchestration-layer/#getstarted/setup/basic_installation) 
 
 There are more detailed setup details according to the environment of the machine for the setup.
 
-If you are going to play IoT SOL on an Edison board, please visit [Edison + StartKit](#getstarted/setup/edison_startkit).
+If you are going to play IoT SOL on an Edison board, please visit [Edison + StartKit](http://01org.github.io/intel-iot-services-orchestration-layer/#getstarted/setup/edison_startkit).
 
-For Linux PC, please visit [Linux](#getstarted/setup/linux).
+For Linux PC, please visit [Linux](http://01org.github.io/intel-iot-services-orchestration-layer/#getstarted/setup/linux).
 
-For Windows PC, please visit [Windows](#getstarted/setup/windows).
+For Windows PC, please visit [Windows](http://01org.github.io/intel-iot-services-orchestration-layer/#getstarted/setup/windows).
 
 ### Advanced
 
@@ -28,4 +28,4 @@ This section list multiple real examples that you could follow to create interes
 
 ### Reference
 
-More introduction and design information, please visit [Reference](#reference)
+More introduction and design information, please visit [Reference](http://01org.github.io/intel-iot-services-orchestration-layer/#reference)
